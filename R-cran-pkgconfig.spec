@@ -4,7 +4,7 @@
 Summary:	Private configuration for R packages
 Name:		R-cran-%{modulename}
 Version:	2.0.3
-Release:	1
+Release:	2
 License:	MIT
 Group:		Applications/Math
 Source0:	https://cran.r-project.org/src/contrib/%{modulename}_%{fversion}.tar.gz
@@ -13,7 +13,6 @@ URL:		https://cran.r-project.org/package=%{modulename}
 BuildRequires:	R
 
 Requires:	R
-BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
