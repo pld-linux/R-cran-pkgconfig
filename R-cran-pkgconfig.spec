@@ -4,7 +4,7 @@
 Summary:	Private configuration for R packages
 Name:		R-cran-%{modulename}
 Version:	2.0.3
-Release:	3
+Release:	4
 License:	MIT
 Group:		Applications/Math
 Source0:	https://cran.r-project.org/src/contrib/%{modulename}_%{fversion}.tar.gz
